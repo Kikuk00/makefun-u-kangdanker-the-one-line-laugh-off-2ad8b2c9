@@ -5,15 +5,20 @@ Writes a single original one-liner to entry.txt.
 
 The joke: a doctor's advice is obeyed in the most literal, useless way
 possible -- the patient "fixes" the problem by moving it from the bed to
-standing up, and the only thing that improves is his calves.
+standing up, and the only thing that improves is his calves. Revised
+from a longer first draft: the setup is tightened ("said no phone in
+bed" instead of "told me to stop looking at my phone in bed"), the
+dead-weight "my sleep hasn't improved" clause is cut to "my sleep's
+the same", and the limp payoff verb "have" is replaced with the vivid
+"ripped", so the punchline lands on a concrete image.
 """
 
 import os
 import sys
 
 LINE = (
-    "My doctor told me to stop looking at my phone in bed, so now I look "
-    "at it standing up \u2014 my sleep hasn't improved, but my calves have."
+    "My doctor said no phone in bed, so now I scroll standing up "
+    "\u2014 my sleep's the same, but my calves are ripped."
 )
 
 MAX_CHARS = 200
